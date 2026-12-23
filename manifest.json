@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "short_name": "__MSG_extensionShortName__",
+  "version": "1.0",
+  "default_locale": "zh_CN",
+  "description": "__MSG_extensionDescription__",
+  "permissions": ["storage"],
+  "icons": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},
+  "action": {"default_icon":{"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},"default_popup":"popup.html","default_title":"__MSG_extensionShortName__"},
+  "content_scripts": [{
+    "matches":["https://www.bilibili.com/","https://www.bilibili.com/?*","https://www.bilibili.com/index.html*"],
+    "run_at":"document_start",
+    "js":["shared.js","brand.js","feeds.js","timeline.js","library.js","panel.js","home.js"],
+    "css":["home.css"]
+  }]
+}

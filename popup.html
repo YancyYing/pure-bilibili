@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<title>纯净站</title>
+<style>
+:root{color-scheme:light;--bg:#f4f7fa;--paper:white;--ink:#1c3045;--sub:#607588;--line:#e6edf2;--soft:#e4f6ff;--blue:#007ead}
+:root.dark{color-scheme:dark;--bg:#111c29;--paper:#1e3043;--ink:#eff8ff;--sub:#adc2d6;--line:#30495f;--soft:#154864;--blue:#69d3ff}
+body{width:346px;margin:0;padding:18px;background:var(--bg);color:var(--ink);font:14px system-ui,sans-serif}
+header,label,footer,span{display:flex;align-items:center;gap:10px}
+header,footer,label{justify-content:space-between}
+strong{font-size:19px;letter-spacing:1px}
+a{color:var(--blue);text-decoration:none;font-size:13px}
+h2{font-size:13px;margin:18px 4px 8px;color:var(--sub);font-weight:500}
+section,aside{background:var(--paper);border-radius:15px;padding:0 14px}
+aside{padding:5px;display:flex}
+button,select{font:inherit;color:inherit;border:0;cursor:pointer;border-radius:11px;background:var(--paper);padding:9px 6px}
+button{flex:1}
+button:hover,label:hover,svg{color:var(--blue)}
+[aria-pressed=true]{color:var(--blue);background:var(--soft);font-weight:600}
+p,footer{font-size:13px;color:var(--sub)}
+p{margin:9px 4px}
+label{height:46px;cursor:pointer}
+label+label{border-top:1px solid var(--line)}
+input{appearance:none;margin:0;background:#8797aa;width:36px;height:21px;border-radius:20px;padding:3px;cursor:pointer}
+input:checked{background:#009fd9}
+input:before{content:'';display:block;width:15px;height:15px;background:white;border-radius:50%;transition:transform .15s}
+input:checked:before{transform:translateX(15px)}
+footer{margin:15px 4px 0}
+[hidden]{display:none}
+</style>
+<header><span><img width="34" src="icons/48.png"><strong>纯净站</strong></span><a href="https://www.bilibili.com/" target="_blank" rel="noopener">打开 B 站 ↗</a></header>
+<h2>首页布局</h2>
+<aside><button id="original">原样</button><button id="clean">隐藏推荐</button><button id="focus">只搜不逛</button></aside>
+<p></p>
+<div><h2>常用入口</h2><section></section></div>
+<footer>外观<select aria-label="外观"><option value="auto">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option></select></footer>
+<script src="shared.js"></script><script src="popup.js"></script></html>

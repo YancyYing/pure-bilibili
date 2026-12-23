@@ -1,0 +1,9 @@
+html[data-pure-b] body > :not(pure-b-home) {display:none!important}
+html[data-pure-b],html[data-pure-b] body {
+  background:#f7fbfe!important;
+  margin:0!important;
+  min-width:0!important;
+  min-height:100vh!important;
+  overflow:hidden!important;
+}
+html[data-pure-b="dark"] {background:#121c29!important}
