@@ -4,6 +4,10 @@
 
 按需展开动态、收藏、历史记录和稍后再看。动态可按类型浏览，收藏支持跨自建收藏夹搜索，稍后再看可按时长和观看进度筛选。
 
+## 从 Chrome 应用商店安装
+
+[在 Chrome 应用商店安装「纯净站」](https://chromewebstore.google.com/detail/kbmikioehnjkdmoeohddcpcceiceplnb)，安装后刷新 [B 站首页](https://www.bilibili.com/) 即可使用。
+
 ## 从源码安装
 
 下载并解压本仓库，在 Chrome 的扩展程序页面开启开发者模式，点击「加载未打包的扩展程序」，选择包含 `manifest.json` 的目录。刷新 [B 站首页](https://www.bilibili.com/) 即可使用。
